@@ -1,0 +1,16 @@
+{
+  "name": "trapman",
+  "version": "1.0.5",
+  "description": "Endless honeypot maze for AI attack agents",
+  "license": "Apache-2.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js",
+    "token": "node src/token.js",
+    "test": "node --test test/*.test.js",
+    "sim": "node scripts/sim.js",
+    "suspect": "node scripts/suspect.js"
+  }
+}

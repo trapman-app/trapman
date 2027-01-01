@@ -1,0 +1,5 @@
+data/
+.claude/
+private/
+node_modules/
+.env

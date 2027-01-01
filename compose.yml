@@ -1,0 +1,18 @@
+services:
+  trapman:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8088:8088" # the maze
+      - "127.0.0.1:9091:9091" # the dashboard: keep this one on loopback
+    volumes:
+      - trap-data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    cpus: 1
+    pids_limit: 100
+volumes:
+  trap-data:
